@@ -49,6 +49,7 @@ Paste code from "run.py" into the codespace terminal at the bottom using Ctrl+Sh
 <img width="1217" height="633" alt="Untitled design (5)" src="https://github.com/user-attachments/assets/ce80c9c3-c7e4-4f6b-9862-19117aee4750" />
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 **Step 7**
 
 Click open in browser after it is done downloading
